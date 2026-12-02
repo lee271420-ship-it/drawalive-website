@@ -1,0 +1,21 @@
+# DrawAlive
+
+> DrawAlive is an iPhone and iPad app that turns a photo of a child’s drawing into character art or a short animated video. The app is listed as DrawAlive: Animate Drawings on the Apple App Store (ID 6809782208).
+
+You can start with a camera photo or an image from your library. Use the image option for still artwork or choose a motion to make a short video.
+
+## Product
+
+- [Official website](https://lee271420-ship-it.github.io/drawalive-website/)
+- [Apple App Store](https://apps.apple.com/us/app/drawalive-animate-drawings/id6809782208)
+
+## Guides
+
+- [DrawAlive guide index](https://lee271420-ship-it.github.io/drawalive-website/guides/)
+- [Make a video from a paper drawing](https://lee271420-ship-it.github.io/drawalive-website/guides/animate-a-paper-drawing/): Use AI image to video to animate a paper drawing on iPhone or iPad. See a red dinosaur example made with DrawAlive.
+- [Create character art from a sketch](https://lee271420-ship-it.github.io/drawalive-website/guides/choose-character-art/): Choose a drawing, compare the image with the original, and keep the details your child likes.
+
+## Optional
+
+- [Privacy policy](https://lee271420-ship-it.github.io/drawalive-website/privacy.html)
+- [Terms of use](https://lee271420-ship-it.github.io/drawalive-website/terms.html)
