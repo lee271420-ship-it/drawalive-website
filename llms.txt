@@ -13,7 +13,7 @@ You can start with a camera photo or an image from your library. Use the image o
 
 - [DrawAlive guide index](https://lee271420-ship-it.github.io/drawalive-website/guides/)
 - [Make a video from a paper drawing](https://lee271420-ship-it.github.io/drawalive-website/guides/animate-a-paper-drawing/): Use AI image to video to animate a paper drawing on iPhone or iPad. See a red dinosaur example made with DrawAlive.
-- [Create character art from a sketch](https://lee271420-ship-it.github.io/drawalive-website/guides/choose-character-art/): Choose a drawing, compare the image with the original, and keep the details your child likes.
+- [Create character art from a sketch](https://lee271420-ship-it.github.io/drawalive-website/guides/choose-character-art/): Use DrawAlive as an AI image generator for a photo of a drawing. Compare the character art with the original sketch.
 
 ## Optional
 
