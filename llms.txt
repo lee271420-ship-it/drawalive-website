@@ -1,19 +1,32 @@
 # DrawAlive
 
-> DrawAlive is an iPhone and iPad app that turns a photo of a child’s drawing into character art or a short animated video. The app is listed as DrawAlive: Animate Drawings on the Apple App Store (ID 6809782208).
+> DrawAlive is an iPhone and iPad app that turns a photo of a child's drawing into character art in 8 styles, or a 5-second video. App Store ID 6809782208.
 
-You can start with a camera photo or an image from your library. Use the image option for still artwork or choose a motion to make a short video.
+## Facts
 
-## Product
+- Input: a photo of a drawing, an image from the library, or a drawing made in the app
+- Styles: 3D Character, Real World, Plush Toy, Storybook, Pixel Blocks, Clay, Coloring Page, Christmas Magic
+- Output: images and 5-second videos. It does not export 3D model files and does not make physical toys
+- Free: one preview per device, with 4 versions of one drawing. Videos need DrawAlive Pro
+- US prices (December 2026): $9.99 a week, $14.99 a month, $39.99 a year
+- Requires iOS 17 or iPadOS 17 or later. There is no Android or web version
+- Not connected to Drawings Alive, or to other apps named DrawAlive (such as drawalive.app)
 
-- [Official website](https://lee271420-ship-it.github.io/drawalive-website/)
-- [Apple App Store](https://apps.apple.com/us/app/drawalive-animate-drawings/id6809782208)
+## Links
+
+- [Website](https://lee271420-ship-it.github.io/drawalive-website/)
+- [App Store](https://apps.apple.com/us/app/drawalive-animate-drawings/id6809782208)
 
 ## Guides
 
-- [DrawAlive guide index](https://lee271420-ship-it.github.io/drawalive-website/guides/)
-- [Make a video from a paper drawing](https://lee271420-ship-it.github.io/drawalive-website/guides/animate-a-paper-drawing/): Use AI image to video to animate a paper drawing on iPhone or iPad. See a red dinosaur example made with DrawAlive.
-- [Create character art from a sketch](https://lee271420-ship-it.github.io/drawalive-website/guides/choose-character-art/): Use DrawAlive as an AI image generator for a photo of a drawing. Compare the character art with the original sketch.
+- [How to bring kids’ drawings to life](https://lee271420-ship-it.github.io/drawalive-website/guides/bring-kids-drawings-to-life/): Five ways to bring a child’s drawing to life, from a paper flipbook to free web tools and AI apps, with what each one is good for.
+- [Turn a drawing into a 3D character](https://lee271420-ship-it.github.io/drawalive-website/guides/drawing-to-3d-character/): Turn a photo of a child’s drawing into a 3D-style character on iPhone or iPad. See a real before and after, and what a 3D picture can and can’t do.
+- [Turn a drawing into a coloring page](https://lee271420-ship-it.github.io/drawalive-website/guides/drawing-to-coloring-page/): Make a printable coloring page from your child’s own drawing. Works from a phone photo, with tips for clean lines and printing.
+- [Turn a child’s drawing into a plush toy](https://lee271420-ship-it.github.io/drawalive-website/guides/drawing-to-plush/): How to go from a child’s drawing to a real plush toy: preview the design, choose between sewing and a custom maker, and what to send them.
+- [What to do with kids’ artwork](https://lee271420-ship-it.github.io/drawalive-website/guides/what-to-do-with-kids-artwork/): A simple way to deal with the pile of kids’ artwork: what to keep, how to photograph the rest, and seven things to make from the favorites.
+- [Gifts for grandparents from kids’ drawings](https://lee271420-ship-it.github.io/drawalive-website/guides/gifts-from-kids-drawings/): Eight gifts to make from a child’s drawing for grandparents, sorted by how much time you have, including ideas you can send the same day.
+- [Make a video from a paper drawing](https://lee271420-ship-it.github.io/drawalive-website/guides/animate-a-paper-drawing/): Photograph a paper drawing, choose a motion and make a short clip on iPhone or iPad.
+- [Create character art from a sketch](https://lee271420-ship-it.github.io/drawalive-website/guides/choose-character-art/): Turn a photo of a sketch into character art and compare it with the original.
 
 ## Optional
 

@@ -14,7 +14,7 @@
     <meta property="og:title" content="DrawAlive — Bring Kids’ Drawings to Life" />
     <meta property="og:description" content="DrawAlive is an AI drawing animation app for iPhone and iPad. Turn a photo of a child’s drawing into colorful character art or a short animated video." />
     <meta property="og:url" content="https://lee271420-ship-it.github.io/drawalive-website/" />
-    <meta property="og:image" content="https://lee271420-ship-it.github.io/drawalive-website/assets/home-examples.png" />
+    <meta property="og:image" content="https://lee271420-ship-it.github.io/drawalive-website/assets/og-drawing-to-life.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="apple-itunes-app" content="app-id=6809782208" />
     <script type="application/ld+json">
@@ -35,16 +35,76 @@
       "url": "https://lee271420-ship-it.github.io/drawalive-website/",
       "description": "DrawAlive is an AI drawing animation app for iPhone and iPad. Turn a photo of a child’s drawing into colorful character art or a short animated video.",
       "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
-      "image": "https://lee271420-ship-it.github.io/drawalive-website/assets/drawalive-app-icon.png",
+      "image": "https://lee271420-ship-it.github.io/drawalive-website/assets/icon-192.png",
       "installUrl": "https://apps.apple.com/us/app/drawalive-animate-drawings/id6809782208",
       "sameAs": [
         "https://apps.apple.com/us/app/drawalive-animate-drawings/id6809782208"
+      ],
+      "applicationCategory": "DesignApplication",
+      "identifier": "6809782208",
+      "featureList": [
+        "Turn a photo of a drawing into character art",
+        "8 styles including 3D, plush toy, clay, storybook and coloring page",
+        "5-second character videos",
+        "One free preview with 4 versions"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free download with in-app subscriptions"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lee271420-ship-it.github.io/drawalive-website/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does DrawAlive do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DrawAlive is an iPhone and iPad app that turns a photo of a drawing into a new character picture. It has 8 styles, including 3D, plush toy, clay, storybook and coloring page. It can then make a 5-second video of the character waving, dancing or jumping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is DrawAlive free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app is free to download and includes one free preview per device, with four versions of one drawing to choose from. More images and all videos need DrawAlive Pro. In the US it costs $9.99 a week, $14.99 a month or $39.99 a year. Prices vary by country."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it keep the original drawing’s details?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It aims to keep odd details such as extra legs or a crooked smile. The result is a new AI picture, so some details can change. Adding a short description of the drawing helps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to the drawings I upload?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drawings and creations are saved on your device. The image is sent out to create your result. The privacy policy has the details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which DrawAlive is this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Several apps have similar names. This DrawAlive is App Store ID 6809782208, for iPhone and iPad with iOS or iPadOS 17 or later. It is not connected to Drawings Alive or to other apps named DrawAlive."
+          }
+        }
       ]
     }
   ]
 }
     </script>
-    <link rel="icon" href="assets/drawalive-app-icon.png" type="image/png" />
+    <link rel="icon" href="assets/icon-192.png" type="image/png" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="resources.css" />
   </head>
@@ -54,7 +114,7 @@
     <header class="site-header" data-header>
       <div class="container nav-wrap">
         <a class="brand" href="#top" aria-label="DrawAlive home">
-          <img class="brand-mark" src="assets/drawalive-app-icon.png" alt="" />
+          <img class="brand-mark" src="assets/icon-192.png" alt="" />
           <span class="brand-name">Draw<span>Alive</span></span>
         </a>
 
@@ -90,7 +150,7 @@
         <div class="container hero-grid">
           <div class="hero-copy reveal">
             <p class="eyebrow"><span class="eyebrow-dot"></span> A little magic for everyday drawings</p>
-            <h1>Bring a drawing<br /><em>to life.</em></h1>
+            <h1>Bring kids’ drawings<br /><em>to life.</em></h1>
             <p class="hero-lede">DrawAlive is an AI drawing animation app for iPhone and iPad. Turn a photo of a child’s drawing into colorful character art or a short animated video.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="https://apps.apple.com/us/app/drawalive-animate-drawings/id6809782208">Download on the App Store <span aria-hidden="true">↗</span></a>
@@ -113,7 +173,7 @@
                 <div class="screen-brand"><span>Draw</span><b>Alive</b><i aria-hidden="true">✦</i></div>
                 <div class="screen-heading">Give your character<br />a little motion.</div>
                 <div class="video-frame">
-                  <video class="hero-video" poster="assets/red-dino-poster.png" muted loop playsinline autoplay preload="metadata">
+                  <video class="hero-video" poster="assets/red-dino-poster.webp" muted loop playsinline autoplay preload="metadata">
                     <source src="assets/red-dino-video.mp4" type="video/mp4" />
                   </video>
                   <button class="video-toggle" type="button" aria-label="Pause preview">
@@ -148,17 +208,17 @@
           <div class="story-grid">
             <article class="story-card story-card-drawing reveal">
               <div class="story-number">01</div>
-              <div class="story-image drawing-image"><img src="assets/reference-to-dino.png" alt="A child drawing beside a blue dinosaur" /></div>
+              <div class="story-image drawing-image"><img src="assets/reference-to-dino.webp" loading="lazy" alt="A child drawing beside a blue dinosaur" /></div>
               <div class="story-card-copy"><h3>Start with their idea</h3><p>Take a photo or choose a favorite sketch from your library.</p></div>
             </article>
             <article class="story-card story-card-character reveal reveal-delay-short">
               <div class="story-number">02</div>
-              <div class="story-image character-image"><img src="assets/drawalive-app-icon.png" alt="A cheerful red dinosaur in a garden" /></div>
+              <div class="story-image character-image"><img src="assets/drawalive-app-icon-card.webp" loading="lazy" alt="A cheerful red dinosaur in a garden" /></div>
               <div class="story-card-copy"><h3>Meet the character</h3><p>DrawAlive gives every line, color, and idea a life of its own.</p></div>
             </article>
             <article class="story-card story-card-motion reveal reveal-delay">
               <div class="story-number">03</div>
-              <div class="story-image motion-image"><img src="assets/red-dino-poster.png" alt="A red dinosaur ready to move" /></div>
+              <div class="story-image motion-image"><img src="assets/red-dino-poster.webp" loading="lazy" alt="A red dinosaur ready to move" /></div>
               <div class="story-card-copy"><h3>Make it move</h3><p>Choose a playful motion and keep a short video to share.</p></div>
             </article>
           </div>
@@ -169,7 +229,7 @@
         <div class="container feature-layout">
           <div class="feature-visual reveal">
             <div class="feature-visual-label"><span class="pulse-dot"></span> Your creative studio</div>
-            <img src="assets/home-examples.png" alt="DrawAlive example characters including a dinosaur, cat, and butterfly" />
+            <img src="assets/home-examples.webp" loading="lazy" width="1400" height="467" alt="DrawAlive example characters including a dinosaur, cat, and butterfly" />
             <div class="feature-sticker"><span>Save</span><strong>the<br />wonder</strong></div>
           </div>
           <div class="feature-copy reveal reveal-delay">
@@ -217,12 +277,18 @@
         <div class="container">
           <h2 id="guides-title">DrawAlive guides</h2>
           <ul class="resource-list">
-            <li><a href="guides/animate-a-paper-drawing/"><strong>Make a video from a paper drawing</strong><span>Use AI image to video to animate a paper drawing on iPhone or iPad. See a red dinosaur example made with DrawAlive.</span></a></li>
-            <li><a href="guides/choose-character-art/"><strong>Create character art from a sketch</strong><span>Use DrawAlive as an AI image generator for a photo of a drawing. Compare the character art with the original sketch.</span></a></li>
+            <li><a href="guides/bring-kids-drawings-to-life/"><strong>How to bring kids’ drawings to life</strong><span>Five ways to bring a child’s drawing to life, from a paper flipbook to free web tools and AI apps, with what each one is good for.</span></a></li>
+            <li><a href="guides/drawing-to-3d-character/"><strong>Turn a drawing into a 3D character</strong><span>Turn a photo of a child’s drawing into a 3D-style character on iPhone or iPad. See a real before and after, and what a 3D picture can and can’t do.</span></a></li>
+            <li><a href="guides/drawing-to-coloring-page/"><strong>Turn a drawing into a coloring page</strong><span>Make a printable coloring page from your child’s own drawing. Works from a phone photo, with tips for clean lines and printing.</span></a></li>
+            <li><a href="guides/drawing-to-plush/"><strong>Turn a child’s drawing into a plush toy</strong><span>How to go from a child’s drawing to a real plush toy: preview the design, choose between sewing and a custom maker, and what to send them.</span></a></li>
+            <li><a href="guides/what-to-do-with-kids-artwork/"><strong>What to do with kids’ artwork</strong><span>A simple way to deal with the pile of kids’ artwork: what to keep, how to photograph the rest, and seven things to make from the favorites.</span></a></li>
+            <li><a href="guides/gifts-from-kids-drawings/"><strong>Gifts for grandparents from kids’ drawings</strong><span>Eight gifts to make from a child’s drawing for grandparents, sorted by how much time you have, including ideas you can send the same day.</span></a></li>
           </ul>
           <a class="text-link" href="guides/">Browse all guides <span aria-hidden="true">↗</span></a>
         </div>
       </section>
+
+      <section class="home-faq" id="faq"><div class="container"><h2>Questions parents ask</h2><h3>What does DrawAlive do?</h3><p>DrawAlive is an iPhone and iPad app that turns a photo of a drawing into a new character picture. It has 8 styles, including 3D, plush toy, clay, storybook and coloring page. It can then make a 5-second video of the character waving, dancing or jumping.</p><h3>Is DrawAlive free?</h3><p>The app is free to download and includes one free preview per device, with four versions of one drawing to choose from. More images and all videos need DrawAlive Pro. In the US it costs $9.99 a week, $14.99 a month or $39.99 a year. Prices vary by country.</p><h3>Does it keep the original drawing’s details?</h3><p>It aims to keep odd details such as extra legs or a crooked smile. The result is a new AI picture, so some details can change. Adding a short description of the drawing helps.</p><h3>What happens to the drawings I upload?</h3><p>Drawings and creations are saved on your device. The image is sent out to create your result. The <a href="privacy.html">privacy policy</a> has the details.</p><h3>Which DrawAlive is this?</h3><p>Several apps have similar names. This DrawAlive is App Store ID 6809782208, for iPhone and iPad with iOS or iPadOS 17 or later. It is not connected to Drawings Alive or to other apps named DrawAlive.</p></div></section>
 
       <section class="section trust-section">
         <div class="container trust-layout reveal">
@@ -235,7 +301,7 @@
     <footer class="site-footer" id="contact">
       <div class="container footer-top">
         <div class="footer-brand">
-          <a class="brand" href="#top" aria-label="DrawAlive home"><img class="brand-mark" src="assets/drawalive-app-icon.png" alt="" /><span class="brand-name">Draw<span>Alive</span></span></a>
+          <a class="brand" href="#top" aria-label="DrawAlive home"><img class="brand-mark" src="assets/icon-192.png" alt="" /><span class="brand-name">Draw<span>Alive</span></span></a>
           <p>Every drawing has a story.</p>
         </div>
         <div class="footer-column"><p class="footer-label">Contact</p><a href="mailto:matt1232026@gmail.com">matt1232026@gmail.com</a><span>For product questions, support, and partnerships.</span></div>

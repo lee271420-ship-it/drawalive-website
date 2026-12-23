@@ -1,21 +1,15 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://lee271420-ship-it.github.io/drawalive-website/</loc>
-  </url>
-  <url>
-    <loc>https://lee271420-ship-it.github.io/drawalive-website/guides/</loc>
-  </url>
-  <url>
-    <loc>https://lee271420-ship-it.github.io/drawalive-website/guides/animate-a-paper-drawing/</loc>
-  </url>
-  <url>
-    <loc>https://lee271420-ship-it.github.io/drawalive-website/guides/choose-character-art/</loc>
-  </url>
-  <url>
-    <loc>https://lee271420-ship-it.github.io/drawalive-website/privacy.html</loc>
-  </url>
-  <url>
-    <loc>https://lee271420-ship-it.github.io/drawalive-website/terms.html</loc>
-  </url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/guides/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/guides/bring-kids-drawings-to-life/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/guides/drawing-to-3d-character/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/guides/drawing-to-coloring-page/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/guides/drawing-to-plush/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/guides/what-to-do-with-kids-artwork/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/guides/gifts-from-kids-drawings/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/guides/animate-a-paper-drawing/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/guides/choose-character-art/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/privacy.html</loc></url>
+  <url><loc>https://lee271420-ship-it.github.io/drawalive-website/terms.html</loc></url>
 </urlset>

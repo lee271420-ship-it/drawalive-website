@@ -70,3 +70,18 @@
 .resource-footer { padding: 1.25rem 0 2rem; border-top: 1px solid var(--line); }
 .resource-footer .container { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 .resource-footer a { display: inline-block; padding-block: .6rem; color: var(--blue-deep); text-decoration: underline; text-underline-offset: .15em; }
+/* guides v2 */
+.resource-answer { max-width: 65ch; margin: 1.5rem 0 .75rem; font-size: clamp(1.125rem, 2vw, 1.3rem); line-height: 1.6; }
+.resource-date { color: var(--ink-soft); font-size: .9375rem; }
+.resource-pair div { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: center; }
+.resource-pair img { max-height: 460px; object-fit: contain; }
+.resource-content > .resource-figure:not(.resource-pair) img { width: min(100%, 300px); }
+.resource-table { overflow-x: auto; margin: 1rem 0 1.5rem; }
+.resource-table table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .97rem; line-height: 1.45; }
+.resource-table th, .resource-table td { padding: .75rem .9rem .75rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.resource-content .button { color: white; }
+.home-faq { padding: clamp(4rem, 9vw, 7rem) 0; }
+.home-faq .container { max-width: 880px; }
+.home-faq h2 { font-size: clamp(2.15rem, 5vw, 3.6rem); }
+.home-faq h3 { margin: 1.75rem 0 .4rem; font-size: 1.2rem; letter-spacing: -.02em; }
+.home-faq p { max-width: 68ch; color: var(--ink-soft); line-height: 1.65; }
