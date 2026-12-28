@@ -1,7 +1,7 @@
 # DrawAlive Privacy Policy
 
 **Effective date:** September 11, 2026  
-**Last updated:** November 16, 2026
+**Last updated:** December 28, 2026
 
 DrawAlive is a family-oriented creative application that helps users turn drawings and photographs into generated images and short videos. This Privacy Policy explains what information DrawAlive processes, why we process it, how long we keep it, when it is shared, and the choices and rights available to you.
 
@@ -27,6 +27,7 @@ When you use a creation feature, we may process:
 
 - photographs, scans, drawings, worksheets, or other images you select or capture;
 - generated images, generated videos, and temporary processing artifacts;
+- a short voice recording, only when you use the Talk feature and allow the microphone. It is processed on your device to move the drawing’s mouth and change the sound of the voice. We never receive it. It leaves your device only if you save or share the finished video yourself;
 - creation settings such as selected style, motion, aspect ratio, and generation status; and
 - information you include in a support request.
 
@@ -34,7 +35,7 @@ You control what you choose to submit. Please do not upload a photograph, a chil
 
 ### B. Device, app, and service information
 
-The MVP does not require an account, username, password, or social login. The app creates a random anonymous device identifier and sends it with requests so that the Service can maintain generation status, usage allowances, subscription entitlements, prevent abuse, and return results to the correct app installation.
+The MVP does not require an account, username, password, or social login. The app creates a random anonymous device identifier and sends it with requests so that the Service can maintain generation status, star balance, usage allowances, subscription entitlements, prevent abuse, and return results to the correct app installation.
 
 Depending on the request and the platform, we may also process:
 
@@ -50,10 +51,7 @@ We do not use the anonymous identifier to create a public profile, and we do not
 
 Purchases are made through Apple’s App Store. Apple processes payment information under Apple’s own terms and privacy policy; DrawAlive does not receive your full payment-card number.
 
-To activate and maintain a subscription, we and our subscription infrastructure may receive or process product identifiers, transaction or entitlement status, purchase and renewal dates, expiration or cancellation status, refund status, and an app/device identifier. RevenueCat may process this information as our subscription-management service provider. We use it to provide the benefits displayed in the app, including:
-
-- **Monthly plan:** 100 image generations and 5 video generations per subscription period; and
-- **Annual plan:** 1,200 image generations and 60 video generations per annual subscription period.
+To activate and maintain a subscription, we and our subscription infrastructure may receive or process product identifiers, transaction or entitlement status, purchase and renewal dates, expiration or cancellation status, refund status, and an app/device identifier. RevenueCat may process this information as our subscription-management service provider. We use it to open the membership features shown in the app and to add purchased stars to your balance.
 
 The exact price, taxes, renewal terms, and available products are shown by Apple at purchase.
 
@@ -95,6 +93,7 @@ We do not sell personal information. We do not share personal information for cr
 
 DrawAlive is designed to minimise server-side media retention:
 
+- Voice recordings made for a talking drawing are temporary files on your device and are deleted when you close the page. They are not uploaded.
 - Images and creations saved in the app are stored in the app’s local Application Support storage on your device.
 - A compressed image is sent to the generation pipeline only when you request validation, image generation, or video generation.
 - The Cloudflare Worker coordinates a job and forwards the request to a generation provider. The Worker is configured not to keep a permanent library of your original images, generated images, or videos.

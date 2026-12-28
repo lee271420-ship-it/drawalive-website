@@ -1,7 +1,7 @@
 # DrawAlive User Agreement and Terms of Use
 
 **Effective date:** September 11, 2026  
-**Last updated:** September 11, 2026
+**Last updated:** December 28, 2026
 
 These User Agreement and Terms of Use (“Terms”) govern your use of the DrawAlive mobile application, website, and related services (collectively, the “Service”). The Service helps families turn drawings and photographs into generated images and short videos.
 
@@ -22,7 +22,8 @@ DrawAlive provides tools that may:
 - capture or select an image from your device;
 - validate or prepare an image for generation;
 - create an AI-generated image based on the submitted content and selected style;
-- create a short AI-generated video based on a source image and selected motion; and
+- create a short AI-generated video based on a source image and selected motion;
+- animate a drawing and let it speak a line that you record or choose, entirely on your device; and
 - save and display creations locally on your device.
 
 Features, models, providers, supported formats, generation speed, and availability may change. We may add, remove, limit, or suspend features to improve safety, reliability, comply with law, or respond to provider limitations.
@@ -62,26 +63,23 @@ You must not use the Service to:
 
 We may remove content, refuse a generation, limit an account/device, or suspend access when we reasonably believe these Terms, safety requirements, or legal obligations have been violated. We may preserve limited records needed to investigate abuse or comply with law.
 
-## 6. Subscriptions, plans, and generation allowances
+## 6. Membership, stars, and purchases
 
-DrawAlive Pro subscriptions are purchased through Apple’s App Store. Apple displays the applicable price, taxes, billing period, free-trial terms (if any), and renewal terms before purchase.
+DrawAlive Pro memberships and star packs are purchased through Apple’s App Store. Apple displays the applicable price, taxes, billing period, free-trial terms (if any), and renewal terms before purchase.
 
-The MVP plans include the following allowances for each active subscription period:
+**Membership.** An annual or monthly membership opens the features that run on your device: talking drawings without the daily limit, duets, every move and stage, more dancers, unlimited characters, and videos without the DrawAlive mark. A membership does not include AI-generated pictures or videos, except for the small number of stars given once to new members as shown in the app.
 
-| Plan | Image generations | Video generations |
-| --- | ---: | ---: |
-| Monthly | 100 | 5 |
-| Annual | 1,200 | 60 |
+**Stars.** AI-generated pictures and videos are paid for with stars. The app shows how many stars each picture or video costs before you start it. Stars can be bought with or without a membership, are a one-time purchase, and do not expire. If a generation fails, the stars used for it are returned. Stars are not money, cannot be redeemed for cash, cannot be transferred, and may be adjusted after a refund, chargeback, fraud determination, or correction of an error.
 
-The annual allowance is provided for the annual subscription period and is not divided into a monthly allowance unless the app explicitly says otherwise. A generation allowance is consumed according to the usage state shown in the app when a generation starts. Failed requests may be returned where the system can verify that a generation did not complete, but an allowance is not a cash balance and cannot be redeemed for money.
+**Earlier memberships.** A membership bought in an app version before 1.3.0 keeps the picture and video allowance that was shown when it was bought, for as long as that same membership continues without interruption. Unused allowances do not roll over between subscription periods.
 
-Unused allowances do not roll over between subscription periods unless DrawAlive explicitly states otherwise. Allowances are personal to the app/device entitlement, are not transferable, and may be adjusted after a refund, chargeback, fraud determination, or correction of an error.
+**Free trial.** A free trial, where offered, turns into a paid membership unless it is cancelled at least 24 hours before it ends.
 
 Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period or within the timing shown by Apple. You can manage or cancel a subscription in your Apple account’s subscription settings. Deleting the app does not necessarily cancel a subscription. Apple controls billing, refunds, and payment processing under Apple’s terms and applicable law.
 
 ## 7. Permissions and local storage
 
-The app may request camera or photo-library access so that you can capture or choose content. You can decline or change permissions in iOS Settings, but some features may not work without them.
+The app may request camera, photo-library, or microphone access so that you can capture or choose content or record a line for a drawing. You can decline or change permissions in iOS Settings, but some features may not work without them.
 
 Creations that you save in the app are normally stored locally in the app’s storage on your device. You are responsible for maintaining backups of content that matters to you. Deleting the app, clearing app data, or using the app’s delete function may permanently remove local files.
 
