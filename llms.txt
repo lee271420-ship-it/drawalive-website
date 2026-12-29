@@ -39,6 +39,15 @@
 - [How to draw an easy rabbit](https://drawaliveapp.com/guides/how-to-draw-a-rabbit/): An easy bunny drawing for kids in 4 steps with pictures.
 - [How to draw an easy fish](https://drawaliveapp.com/guides/how-to-draw-a-fish/): A very easy fish drawing for kids in 4 steps with pictures.
 - [How to draw a cute ghost](https://drawaliveapp.com/guides/how-to-draw-a-ghost/): A friendly, easy ghost drawing for kids in 4 steps with pictures.
+- [How to animate a drawing and make it come to life](https://drawaliveapp.com/guides/how-to-animate-a-drawing/): How to make a drawing move: build a paper flipbook step by step, or animate it on iPhone and iPad.
+- [Free printable coloring pages for kids](https://drawaliveapp.com/guides/printable-coloring-pages/): 17 easy coloring pages for kids: dinosaur, cat, dog, unicorn, horse, car, airplane and more. Free to download and print.
+- [How to draw an easy horse](https://drawaliveapp.com/guides/how-to-draw-a-horse/): An easy horse drawing for kids in 4 steps with pictures.
+- [How to draw an easy giraffe](https://drawaliveapp.com/guides/how-to-draw-a-giraffe/): An easy giraffe drawing for kids in 4 steps with pictures.
+- [How to draw an easy car](https://drawaliveapp.com/guides/how-to-draw-a-car/): A very easy car drawing for kids in 4 steps with pictures.
+- [How to draw an easy airplane](https://drawaliveapp.com/guides/how-to-draw-an-airplane/): An easy airplane drawing for kids in 4 steps with pictures.
+- [How to draw an easy princess](https://drawaliveapp.com/guides/how-to-draw-a-princess/): An easy princess drawing for kids in 4 steps with pictures, crown and wand included.
+- [Drawing for 5 year olds](https://drawaliveapp.com/guides/drawing-for-5-year-olds/): Easy drawing ideas for 5 year olds, what most children can draw at this age, and how to encourage them.
+- [Animate a drawing online](https://drawaliveapp.com/guides/animate-drawings-online/): Ways to animate a drawing online or on your phone, what each one needs and what you get back.
 - [How to bring kids’ drawings to life](https://drawaliveapp.com/guides/bring-kids-drawings-to-life/): Five ways to bring a child’s drawing to life, from a paper flipbook to free web tools and apps, with what each one is good for.
 - [Turn a drawing into a 3D character](https://drawaliveapp.com/guides/drawing-to-3d-character/): Turn a photo of a child’s drawing into a 3D-style character on iPhone or iPad. See a real before and after, and what a 3D picture can and can’t do.
 - [Turn a drawing into a coloring page](https://drawaliveapp.com/guides/drawing-to-coloring-page/): Make a printable coloring page from your child’s own drawing. Works from a phone photo, with tips for clean lines and printing.
@@ -48,7 +57,7 @@
 - [Animate a paper drawing with AI](https://drawaliveapp.com/guides/animate-a-paper-drawing/): Turn a photo of a paper drawing into a short moving video on iPhone or iPad. See a red dinosaur example and tips for a clear photo.
 - [Turn a sketch into character art](https://drawaliveapp.com/guides/choose-character-art/): Turn a photo of a child’s sketch into character art and compare it with the original drawing.
 
-## Guides (Português)
+## Guides (Português (Brasil))
 - [Como animar um desenho](https://drawaliveapp.com/pt/animar-desenho/): Como animar desenho infantil grátis no iPhone, no iPad, no navegador ou no papel, e o que é grátis no app DrawAlive.
 - [Faça o seu desenho dançar](https://drawaliveapp.com/pt/fazer-desenho-dancar/): Desenhe qualquer personagem e veja dançar. Dicas para o desenho que se mexe ficar divertido no iPhone e iPad.
 - [Como fazer um desenho falar](https://drawaliveapp.com/pt/fazer-desenho-falar/): Faça o desenho da criança falar com a sua voz ou com um texto. Vozes engraçadas, duetos e vídeo com som.
@@ -72,6 +81,13 @@
 - [Como desenhar um coelho fácil](https://drawaliveapp.com/pt/como-desenhar-um-coelho/): Desenho de coelho fácil em 4 passos com imagens.
 - [Como desenhar um peixe fácil](https://drawaliveapp.com/pt/como-desenhar-um-peixe/): Desenho de peixe bem fácil em 4 passos com imagens.
 - [Como desenhar um fantasma fofo](https://drawaliveapp.com/pt/como-desenhar-um-fantasma/): Desenho de fantasminha fácil em 4 passos com imagens.
+- [Como fazer um desenho que se mexe](https://drawaliveapp.com/pt/como-fazer-desenho-que-se-mexe/): Como fazer um desenho que se mexe no papel com um flipbook, ou animar no iPhone e iPad.
+- [Desenhos para crianças colorir e imprimir](https://drawaliveapp.com/pt/desenhos-para-colorir-e-imprimir/): 17 desenhos fáceis para colorir: dinossauro, gato, cachorro, unicórnio, cavalo, carro, avião e mais. Grátis.
+- [Como desenhar um cavalo fácil](https://drawaliveapp.com/pt/como-desenhar-um-cavalo/): Desenho de cavalo fácil em 4 passos com imagens.
+- [Como desenhar uma girafa fácil](https://drawaliveapp.com/pt/como-desenhar-uma-girafa/): Desenho de girafa fácil em 4 passos com imagens.
+- [Como desenhar um carro fácil](https://drawaliveapp.com/pt/como-desenhar-um-carro/): Desenho de carro bem fácil em 4 passos com imagens.
+- [Como desenhar um avião fácil](https://drawaliveapp.com/pt/como-desenhar-um-aviao/): Desenho de avião fácil em 4 passos com imagens.
+- [Como desenhar uma princesa fácil](https://drawaliveapp.com/pt/como-desenhar-uma-princesa/): Desenho de princesa fácil em 4 passos, com coroa e varinha.
 
 ## Guides (Español)
 - [Cómo animar dibujos](https://drawaliveapp.com/es/animar-dibujos/): Cómo animar dibujos de niños gratis en iPhone, iPad, en el navegador o en papel, y qué es gratis en DrawAlive.
@@ -95,3 +111,192 @@
 - [Cómo dibujar un conejo fácil](https://drawaliveapp.com/es/como-dibujar-un-conejo/): Cómo dibujar un conejo fácil en 4 pasos con imágenes.
 - [Cómo dibujar un pez fácil](https://drawaliveapp.com/es/como-dibujar-un-pez/): Dibujo de pez muy fácil en 4 pasos con imágenes.
 - [Cómo dibujar un fantasma tierno](https://drawaliveapp.com/es/como-dibujar-un-fantasma/): Dibujo de fantasma fácil para niños en 4 pasos.
+- [Cómo hacer dibujos que se mueven](https://drawaliveapp.com/es/como-hacer-dibujos-que-se-mueven/): Cómo hacer dibujos que se mueven en papel con un folioscopio, o animarlos en iPhone y iPad.
+- [Dibujos para colorear e imprimir](https://drawaliveapp.com/es/dibujos-para-colorear-e-imprimir/): 17 dibujos fáciles para colorear: dinosaurio, gato, perro, unicornio, caballo, coche, avión y más. Gratis.
+- [Cómo dibujar un caballo fácil](https://drawaliveapp.com/es/como-dibujar-un-caballo/): Dibujo de caballo fácil en 4 pasos con imágenes.
+- [Cómo dibujar una jirafa fácil](https://drawaliveapp.com/es/como-dibujar-una-jirafa/): Dibujo de jirafa fácil en 4 pasos con imágenes.
+- [Cómo dibujar un coche fácil](https://drawaliveapp.com/es/como-dibujar-un-coche/): Dibujo de coche muy fácil en 4 pasos con imágenes.
+- [Cómo dibujar un avión fácil](https://drawaliveapp.com/es/como-dibujar-un-avion/): Dibujo de avión fácil en 4 pasos con imágenes.
+- [Cómo dibujar una princesa fácil](https://drawaliveapp.com/es/como-dibujar-una-princesa/): Dibujo de princesa fácil en 4 pasos, con corona y varita.
+
+## Guides (Deutsch)
+- [Zeichnung animieren](https://drawaliveapp.com/de/animate-kids-drawings/): Kinderzeichnungen kostenlos animieren: mit der App, im Browser oder als Daumenkino.
+- [Bring deine Zeichnung zum Tanzen](https://drawaliveapp.com/de/make-your-drawing-dance/): Male irgendwen und sieh ihn tanzen. So wird aus der Kinderzeichnung eine Tanzfigur.
+- [Lass deine Zeichnung sprechen](https://drawaliveapp.com/de/talking-drawings/): Mit eigener Stimme oder Text: So spricht die Zeichnung deines Kindes.
+- [Eine Mal-App für Kinder](https://drawaliveapp.com/de/drawing-app-for-kids/): Einfache Zeichen-App für Kinder: mit dem Finger malen und das Bild wird lebendig. Ohne Werbung und Konto.
+- [Wie bringt man eine Zeichnung zum Bewegen?](https://drawaliveapp.com/de/drawing-that-moves/): Schritt für Schritt ein Daumenkino zeichnen, damit sich die Kinderzeichnung bewegt.
+- [Ausmalbilder zum Ausdrucken](https://drawaliveapp.com/de/coloring-pages/): 17 einfache Ausmalbilder: Dino, Katze, Hund, Einhorn, Pferd, Auto, Flugzeug und mehr. Gratis herunterladen und drucken.
+- [Zeichenideen-Generator](https://drawaliveapp.com/de/drawing-ideas-generator/): Auf Knopfdruck eine lustige Malidee: Figur, Tätigkeit und Ort.
+- [So zeichnest du einen Dino](https://drawaliveapp.com/de/how-to-draw-a-dinosaur/): Dino zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du eine Katze](https://drawaliveapp.com/de/how-to-draw-a-cat/): Katze zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du einen Hund](https://drawaliveapp.com/de/how-to-draw-a-dog/): Hund zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du ein Einhorn](https://drawaliveapp.com/de/how-to-draw-a-unicorn/): Einhorn zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du einen Roboter](https://drawaliveapp.com/de/how-to-draw-a-robot/): Roboter zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du einen Hasen](https://drawaliveapp.com/de/how-to-draw-a-rabbit/): Hase zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du ein Pferd](https://drawaliveapp.com/de/how-to-draw-a-horse/): Pferd zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du eine Giraffe](https://drawaliveapp.com/de/how-to-draw-a-giraffe/): Giraffe zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du ein Auto](https://drawaliveapp.com/de/how-to-draw-a-car/): Auto zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du ein Flugzeug](https://drawaliveapp.com/de/how-to-draw-a-plane/): Flugzeug zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du eine Prinzessin](https://drawaliveapp.com/de/how-to-draw-a-princess/): Prinzessin zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du einen Superhelden](https://drawaliveapp.com/de/how-to-draw-a-superhero/): Superheld zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du eine Krake](https://drawaliveapp.com/de/how-to-draw-an-octopus/): Krake zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du einen Fisch](https://drawaliveapp.com/de/how-to-draw-a-fish/): Fisch zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du ein Gespenst](https://drawaliveapp.com/de/how-to-draw-a-ghost/): Gespenst zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du ein Capybara](https://drawaliveapp.com/de/how-to-draw-a-capybara/): Capybara zeichnen lernen in 4 einfachen Schritten mit Bildern.
+- [So zeichnest du ein Axolotl](https://drawaliveapp.com/de/how-to-draw-an-axolotl/): Axolotl zeichnen lernen in 4 einfachen Schritten mit Bildern.
+
+## Guides (Français)
+- [Comment animer un dessin](https://drawaliveapp.com/fr/animate-kids-drawings/): Comment animer un dessin d’enfant gratuitement : application, navigateur ou folioscope.
+- [Faites danser votre dessin](https://drawaliveapp.com/fr/make-your-drawing-dance/): Dessinez n’importe qui et regardez-le danser.
+- [Faites parler votre dessin](https://drawaliveapp.com/fr/talking-drawings/): Le dessin de votre enfant parle avec votre voix ou un texte.
+- [Une application de dessin pour enfants](https://drawaliveapp.com/fr/drawing-app-for-kids/): Application de dessin simple : on dessine au doigt et le dessin prend vie. Sans publicité ni compte.
+- [Comment faire un dessin qui bouge ?](https://drawaliveapp.com/fr/drawing-that-moves/): Comment faire un dessin qui bouge avec un folioscope, étape par étape.
+- [Coloriages à imprimer](https://drawaliveapp.com/fr/coloring-pages/): 17 coloriages simples : dinosaure, chat, chien, licorne, cheval, voiture, avion. Gratuits à télécharger.
+- [Générateur d’idées de dessin](https://drawaliveapp.com/fr/drawing-ideas-generator/): Un bouton, une idée de dessin amusante : personnage, action, lieu.
+- [Comment dessiner un dinosaure](https://drawaliveapp.com/fr/how-to-draw-a-dinosaur/): Dessin facile de dinosaure en 4 étapes avec images.
+- [Comment dessiner un chat](https://drawaliveapp.com/fr/how-to-draw-a-cat/): Dessin facile de chat en 4 étapes avec images.
+- [Comment dessiner un chien](https://drawaliveapp.com/fr/how-to-draw-a-dog/): Dessin facile de chien en 4 étapes avec images.
+- [Comment dessiner une licorne](https://drawaliveapp.com/fr/how-to-draw-a-unicorn/): Dessin facile de licorne en 4 étapes avec images.
+- [Comment dessiner un robot](https://drawaliveapp.com/fr/how-to-draw-a-robot/): Dessin facile de robot en 4 étapes avec images.
+- [Comment dessiner un lapin](https://drawaliveapp.com/fr/how-to-draw-a-rabbit/): Dessin facile de lapin en 4 étapes avec images.
+- [Comment dessiner un cheval](https://drawaliveapp.com/fr/how-to-draw-a-horse/): Dessin facile de cheval en 4 étapes avec images.
+- [Comment dessiner une girafe](https://drawaliveapp.com/fr/how-to-draw-a-giraffe/): Dessin facile de girafe en 4 étapes avec images.
+- [Comment dessiner une voiture](https://drawaliveapp.com/fr/how-to-draw-a-car/): Dessin facile de voiture en 4 étapes avec images.
+- [Comment dessiner un avion](https://drawaliveapp.com/fr/how-to-draw-a-plane/): Dessin facile de avion en 4 étapes avec images.
+- [Comment dessiner une princesse](https://drawaliveapp.com/fr/how-to-draw-a-princess/): Dessin facile de princesse en 4 étapes avec images.
+- [Comment dessiner un super-héros](https://drawaliveapp.com/fr/how-to-draw-a-superhero/): Dessin facile de super-héros en 4 étapes avec images.
+- [Comment dessiner une pieuvre](https://drawaliveapp.com/fr/how-to-draw-an-octopus/): Dessin facile de pieuvre en 4 étapes avec images.
+- [Comment dessiner un poisson](https://drawaliveapp.com/fr/how-to-draw-a-fish/): Dessin facile de poisson en 4 étapes avec images.
+- [Comment dessiner un fantôme](https://drawaliveapp.com/fr/how-to-draw-a-ghost/): Dessin facile de fantôme en 4 étapes avec images.
+- [Comment dessiner un capybara](https://drawaliveapp.com/fr/how-to-draw-a-capybara/): Dessin facile de capybara en 4 étapes avec images.
+- [Comment dessiner un axolotl](https://drawaliveapp.com/fr/how-to-draw-an-axolotl/): Dessin facile de axolotl en 4 étapes avec images.
+
+## Guides (Italiano)
+- [Come animare un disegno](https://drawaliveapp.com/it/animate-kids-drawings/): Come animare un disegno di un bambino gratis: con l’app, nel browser o con un flipbook.
+- [Fai ballare il tuo disegno](https://drawaliveapp.com/it/make-your-drawing-dance/): Disegna chiunque e guardalo ballare.
+- [Fai parlare il tuo disegno](https://drawaliveapp.com/it/talking-drawings/): Il disegno del tuo bambino parla con la tua voce o con un testo.
+- [Un’app di disegno per bambini](https://drawaliveapp.com/it/drawing-app-for-kids/): App di disegno semplice: si disegna con il dito e il disegno prende vita. Senza pubblicità né account.
+- [Come si fa un disegno che si muove?](https://drawaliveapp.com/it/drawing-that-moves/): Come creare un disegno che si muove con un flipbook, passo dopo passo.
+- [Disegni da colorare da stampare](https://drawaliveapp.com/it/coloring-pages/): 17 disegni facili da colorare: dinosauro, gatto, cane, unicorno, cavallo, auto, aereo. Gratis.
+- [Generatore di idee da disegnare](https://drawaliveapp.com/it/drawing-ideas-generator/): Un pulsante, un’idea divertente: personaggio, azione, luogo.
+- [Come disegnare un dinosauro](https://drawaliveapp.com/it/how-to-draw-a-dinosaur/): Disegno facile di dinosauro in 4 passi con immagini.
+- [Come disegnare un gatto](https://drawaliveapp.com/it/how-to-draw-a-cat/): Disegno facile di gatto in 4 passi con immagini.
+- [Come disegnare un cane](https://drawaliveapp.com/it/how-to-draw-a-dog/): Disegno facile di cane in 4 passi con immagini.
+- [Come disegnare un unicorno](https://drawaliveapp.com/it/how-to-draw-a-unicorn/): Disegno facile di unicorno in 4 passi con immagini.
+- [Come disegnare un robot](https://drawaliveapp.com/it/how-to-draw-a-robot/): Disegno facile di robot in 4 passi con immagini.
+- [Come disegnare un coniglio](https://drawaliveapp.com/it/how-to-draw-a-rabbit/): Disegno facile di coniglio in 4 passi con immagini.
+- [Come disegnare un cavallo](https://drawaliveapp.com/it/how-to-draw-a-horse/): Disegno facile di cavallo in 4 passi con immagini.
+- [Come disegnare una giraffa](https://drawaliveapp.com/it/how-to-draw-a-giraffe/): Disegno facile di giraffa in 4 passi con immagini.
+- [Come disegnare una macchina](https://drawaliveapp.com/it/how-to-draw-a-car/): Disegno facile di macchina in 4 passi con immagini.
+- [Come disegnare un aereo](https://drawaliveapp.com/it/how-to-draw-a-plane/): Disegno facile di aereo in 4 passi con immagini.
+- [Come disegnare una principessa](https://drawaliveapp.com/it/how-to-draw-a-princess/): Disegno facile di principessa in 4 passi con immagini.
+- [Come disegnare un supereroe](https://drawaliveapp.com/it/how-to-draw-a-superhero/): Disegno facile di supereroe in 4 passi con immagini.
+- [Come disegnare un polpo](https://drawaliveapp.com/it/how-to-draw-an-octopus/): Disegno facile di polpo in 4 passi con immagini.
+- [Come disegnare un pesce](https://drawaliveapp.com/it/how-to-draw-a-fish/): Disegno facile di pesce in 4 passi con immagini.
+- [Come disegnare un fantasma](https://drawaliveapp.com/it/how-to-draw-a-ghost/): Disegno facile di fantasma in 4 passi con immagini.
+- [Come disegnare un capibara](https://drawaliveapp.com/it/how-to-draw-a-capybara/): Disegno facile di capibara in 4 passi con immagini.
+- [Come disegnare un axolotl](https://drawaliveapp.com/it/how-to-draw-an-axolotl/): Disegno facile di axolotl in 4 passi con immagini.
+
+## Guides (日本語)
+- [絵を動かす方法](https://drawaliveapp.com/ja/animate-kids-drawings/): 子どもが描いた絵を無料で動かす方法。アプリ、ブラウザ、パラパラ漫画を紹介。
+- [描いた絵を踊らせよう](https://drawaliveapp.com/ja/make-your-drawing-dance/): 好きなキャラクターを描くと踊りだします。
+- [絵をしゃべらせよう](https://drawaliveapp.com/ja/talking-drawings/): お子さんの絵が、録音した声や文章でしゃべります。
+- [子ども向けのお絵かきアプリ](https://drawaliveapp.com/ja/drawing-app-for-kids/): 指で描くと絵が動きだす、かんたんなお絵かきアプリ。広告も登録もありません。
+- [パラパラ漫画の作り方](https://drawaliveapp.com/ja/drawing-that-moves/): パラパラ漫画で絵を動かす手順を紹介します。
+- [無料の塗り絵プリント](https://drawaliveapp.com/ja/coloring-pages/): 恐竜、ねこ、いぬ、ユニコーン、馬、車、飛行機など17種類のぬりえを無料ダウンロード。
+- [お絵かきお題ジェネレーター](https://drawaliveapp.com/ja/drawing-ideas-generator/): ボタンひとつで楽しいお題が出ます。
+- [恐竜の描き方](https://drawaliveapp.com/ja/how-to-draw-a-dinosaur/): 恐竜の簡単なイラストを4ステップの図で紹介します。
+- [ねこの描き方](https://drawaliveapp.com/ja/how-to-draw-a-cat/): ねこの簡単なイラストを4ステップの図で紹介します。
+- [いぬの描き方](https://drawaliveapp.com/ja/how-to-draw-a-dog/): いぬの簡単なイラストを4ステップの図で紹介します。
+- [ユニコーンの描き方](https://drawaliveapp.com/ja/how-to-draw-a-unicorn/): ユニコーンの簡単なイラストを4ステップの図で紹介します。
+- [ロボットの描き方](https://drawaliveapp.com/ja/how-to-draw-a-robot/): ロボットの簡単なイラストを4ステップの図で紹介します。
+- [うさぎの描き方](https://drawaliveapp.com/ja/how-to-draw-a-rabbit/): うさぎの簡単なイラストを4ステップの図で紹介します。
+- [馬の描き方](https://drawaliveapp.com/ja/how-to-draw-a-horse/): 馬の簡単なイラストを4ステップの図で紹介します。
+- [キリンの描き方](https://drawaliveapp.com/ja/how-to-draw-a-giraffe/): キリンの簡単なイラストを4ステップの図で紹介します。
+- [車の描き方](https://drawaliveapp.com/ja/how-to-draw-a-car/): 車の簡単なイラストを4ステップの図で紹介します。
+- [飛行機の描き方](https://drawaliveapp.com/ja/how-to-draw-a-plane/): 飛行機の簡単なイラストを4ステップの図で紹介します。
+- [お姫様の描き方](https://drawaliveapp.com/ja/how-to-draw-a-princess/): お姫様の簡単なイラストを4ステップの図で紹介します。
+- [ヒーローの描き方](https://drawaliveapp.com/ja/how-to-draw-a-superhero/): ヒーローの簡単なイラストを4ステップの図で紹介します。
+- [たこの描き方](https://drawaliveapp.com/ja/how-to-draw-an-octopus/): たこの簡単なイラストを4ステップの図で紹介します。
+- [魚の描き方](https://drawaliveapp.com/ja/how-to-draw-a-fish/): 魚の簡単なイラストを4ステップの図で紹介します。
+- [おばけの描き方](https://drawaliveapp.com/ja/how-to-draw-a-ghost/): おばけの簡単なイラストを4ステップの図で紹介します。
+- [カピバラの描き方](https://drawaliveapp.com/ja/how-to-draw-a-capybara/): カピバラの簡単なイラストを4ステップの図で紹介します。
+- [ウーパールーパーの描き方](https://drawaliveapp.com/ja/how-to-draw-an-axolotl/): ウーパールーパーの簡単なイラストを4ステップの図で紹介します。
+
+## Guides (العربية)
+- [كيف تحرّك الرسمة](https://drawaliveapp.com/ar/animate-kids-drawings/): كيف تحرّك رسمة طفلك مجاناً: بالتطبيق أو المتصفح أو دفتر التقليب.
+- [اجعل رسمك يرقص](https://drawaliveapp.com/ar/make-your-drawing-dance/): ارسم أي شخصية وشاهدها ترقص.
+- [اجعل رسمك يتكلم](https://drawaliveapp.com/ar/talking-drawings/): رسمة طفلك تتكلم بصوتك أو بنص تكتبه.
+- [تطبيق رسم للأطفال](https://drawaliveapp.com/ar/drawing-app-for-kids/): تطبيق رسم بسيط: ارسم بإصبعك فتدب الحياة في الرسمة. بلا إعلانات وبلا حساب.
+- [كيف تجعل الرسمة تتحرك على الورق](https://drawaliveapp.com/ar/drawing-that-moves/): كيف تصنع رسمة تتحرك بدفتر التقليب خطوة بخطوة.
+- [صفحات تلوين للطباعة](https://drawaliveapp.com/ar/coloring-pages/): 17 رسمة سهلة للتلوين: ديناصور وقطة وكلب ووحيد القرن وحصان وسيارة وطائرة.
+- [مولّد أفكار الرسم](https://drawaliveapp.com/ar/drawing-ideas-generator/): ضغطة زر تعطيك فكرة رسم مسلية.
+- [طريقة رسم ديناصور](https://drawaliveapp.com/ar/how-to-draw-a-dinosaur/): رسم سهل: ديناصور في 4 خطوات مصوّرة.
+- [طريقة رسم قطة](https://drawaliveapp.com/ar/how-to-draw-a-cat/): رسم سهل: قطة في 4 خطوات مصوّرة.
+- [طريقة رسم كلب](https://drawaliveapp.com/ar/how-to-draw-a-dog/): رسم سهل: كلب في 4 خطوات مصوّرة.
+- [طريقة رسم وحيد القرن](https://drawaliveapp.com/ar/how-to-draw-a-unicorn/): رسم سهل: وحيد القرن في 4 خطوات مصوّرة.
+- [طريقة رسم روبوت](https://drawaliveapp.com/ar/how-to-draw-a-robot/): رسم سهل: روبوت في 4 خطوات مصوّرة.
+- [طريقة رسم أرنب](https://drawaliveapp.com/ar/how-to-draw-a-rabbit/): رسم سهل: أرنب في 4 خطوات مصوّرة.
+- [طريقة رسم حصان](https://drawaliveapp.com/ar/how-to-draw-a-horse/): رسم سهل: حصان في 4 خطوات مصوّرة.
+- [طريقة رسم زرافة](https://drawaliveapp.com/ar/how-to-draw-a-giraffe/): رسم سهل: زرافة في 4 خطوات مصوّرة.
+- [طريقة رسم سيارة](https://drawaliveapp.com/ar/how-to-draw-a-car/): رسم سهل: سيارة في 4 خطوات مصوّرة.
+- [طريقة رسم طائرة](https://drawaliveapp.com/ar/how-to-draw-a-plane/): رسم سهل: طائرة في 4 خطوات مصوّرة.
+- [طريقة رسم أميرة](https://drawaliveapp.com/ar/how-to-draw-a-princess/): رسم سهل: أميرة في 4 خطوات مصوّرة.
+- [طريقة رسم بطل خارق](https://drawaliveapp.com/ar/how-to-draw-a-superhero/): رسم سهل: بطل خارق في 4 خطوات مصوّرة.
+- [طريقة رسم أخطبوط](https://drawaliveapp.com/ar/how-to-draw-an-octopus/): رسم سهل: أخطبوط في 4 خطوات مصوّرة.
+- [طريقة رسم سمكة](https://drawaliveapp.com/ar/how-to-draw-a-fish/): رسم سهل: سمكة في 4 خطوات مصوّرة.
+- [طريقة رسم شبح لطيف](https://drawaliveapp.com/ar/how-to-draw-a-ghost/): رسم سهل: شبح لطيف في 4 خطوات مصوّرة.
+- [طريقة رسم كابيبارا](https://drawaliveapp.com/ar/how-to-draw-a-capybara/): رسم سهل: كابيبارا في 4 خطوات مصوّرة.
+- [طريقة رسم سمندل المكسيك](https://drawaliveapp.com/ar/how-to-draw-an-axolotl/): رسم سهل: سمندل المكسيك في 4 خطوات مصوّرة.
+
+## Guides (繁體中文)
+- [如何讓畫動起來](https://drawaliveapp.com/zh-hant/animate-kids-drawings/): 怎麼免費讓小朋友的畫動起來：App、網頁工具或翻翻書。
+- [讓你的畫跳舞](https://drawaliveapp.com/zh-hant/make-your-drawing-dance/): 想畫誰就畫誰，看它跳舞。
+- [讓你的畫說話](https://drawaliveapp.com/zh-hant/talking-drawings/): 用自己的聲音或文字讓孩子的畫開口。
+- [給小朋友的畫畫 App](https://drawaliveapp.com/zh-hant/drawing-app-for-kids/): 簡單的兒童畫畫 App：用手指畫，畫就活起來。無廣告、免註冊。
+- [怎麼畫出會動的圖](https://drawaliveapp.com/zh-hant/drawing-that-moves/): 一步步做出會動的翻翻書。
+- [兒童著色圖免費列印](https://drawaliveapp.com/zh-hant/coloring-pages/): 17 張簡單著色圖：恐龍、貓、狗、獨角獸、馬、汽車、飛機等，免費下載。
+- [畫畫題目產生器](https://drawaliveapp.com/zh-hant/drawing-ideas-generator/): 按一下就有有趣的畫畫題目。
+- [怎麼畫恐龍](https://drawaliveapp.com/zh-hant/how-to-draw-a-dinosaur/): 4 個步驟圖解，輕鬆畫出恐龍。
+- [怎麼畫貓咪](https://drawaliveapp.com/zh-hant/how-to-draw-a-cat/): 4 個步驟圖解，輕鬆畫出貓咪。
+- [怎麼畫小狗](https://drawaliveapp.com/zh-hant/how-to-draw-a-dog/): 4 個步驟圖解，輕鬆畫出小狗。
+- [怎麼畫獨角獸](https://drawaliveapp.com/zh-hant/how-to-draw-a-unicorn/): 4 個步驟圖解，輕鬆畫出獨角獸。
+- [怎麼畫機器人](https://drawaliveapp.com/zh-hant/how-to-draw-a-robot/): 4 個步驟圖解，輕鬆畫出機器人。
+- [怎麼畫兔子](https://drawaliveapp.com/zh-hant/how-to-draw-a-rabbit/): 4 個步驟圖解，輕鬆畫出兔子。
+- [怎麼畫馬](https://drawaliveapp.com/zh-hant/how-to-draw-a-horse/): 4 個步驟圖解，輕鬆畫出馬。
+- [怎麼畫長頸鹿](https://drawaliveapp.com/zh-hant/how-to-draw-a-giraffe/): 4 個步驟圖解，輕鬆畫出長頸鹿。
+- [怎麼畫汽車](https://drawaliveapp.com/zh-hant/how-to-draw-a-car/): 4 個步驟圖解，輕鬆畫出汽車。
+- [怎麼畫飛機](https://drawaliveapp.com/zh-hant/how-to-draw-a-plane/): 4 個步驟圖解，輕鬆畫出飛機。
+- [怎麼畫公主](https://drawaliveapp.com/zh-hant/how-to-draw-a-princess/): 4 個步驟圖解，輕鬆畫出公主。
+- [怎麼畫超級英雄](https://drawaliveapp.com/zh-hant/how-to-draw-a-superhero/): 4 個步驟圖解，輕鬆畫出超級英雄。
+- [怎麼畫章魚](https://drawaliveapp.com/zh-hant/how-to-draw-an-octopus/): 4 個步驟圖解，輕鬆畫出章魚。
+- [怎麼畫魚](https://drawaliveapp.com/zh-hant/how-to-draw-a-fish/): 4 個步驟圖解，輕鬆畫出魚。
+- [怎麼畫小幽靈](https://drawaliveapp.com/zh-hant/how-to-draw-a-ghost/): 4 個步驟圖解，輕鬆畫出小幽靈。
+- [怎麼畫水豚](https://drawaliveapp.com/zh-hant/how-to-draw-a-capybara/): 4 個步驟圖解，輕鬆畫出水豚。
+- [怎麼畫六角恐龍](https://drawaliveapp.com/zh-hant/how-to-draw-an-axolotl/): 4 個步驟圖解，輕鬆畫出六角恐龍。
+
+## Guides (Português (Portugal))
+- [Como animar um desenho](https://drawaliveapp.com/pt-pt/animate-kids-drawings/): Como animar um desenho de criança de graça: app, navegador ou livro de folhear.
+- [Ponha o seu desenho a dançar](https://drawaliveapp.com/pt-pt/make-your-drawing-dance/): Desenhe quem quiser e veja dançar.
+- [Ponha o seu desenho a falar](https://drawaliveapp.com/pt-pt/talking-drawings/): O desenho do seu filho fala com a sua voz ou com um texto.
+- [Uma app de desenho para crianças](https://drawaliveapp.com/pt-pt/drawing-app-for-kids/): App de desenho simples: desenha-se com o dedo e o desenho ganha vida. Sem anúncios nem conta.
+- [Como fazer um desenho mexer?](https://drawaliveapp.com/pt-pt/drawing-that-moves/): Como fazer um desenho que se mexe com um livro de folhear.
+- [Desenhos para colorir e imprimir](https://drawaliveapp.com/pt-pt/coloring-pages/): 17 desenhos fáceis para colorir: dinossauro, gato, cão, unicórnio, cavalo, carro, avião.
+- [Gerador de ideias para desenhar](https://drawaliveapp.com/pt-pt/drawing-ideas-generator/): Um botão, uma ideia divertida: personagem, ação e lugar.
+- [Como desenhar um dinossauro](https://drawaliveapp.com/pt-pt/how-to-draw-a-dinosaur/): Desenho fácil de dinossauro em 4 passos com imagens.
+- [Como desenhar um gato](https://drawaliveapp.com/pt-pt/how-to-draw-a-cat/): Desenho fácil de gato em 4 passos com imagens.
+- [Como desenhar um cão](https://drawaliveapp.com/pt-pt/how-to-draw-a-dog/): Desenho fácil de cão em 4 passos com imagens.
+- [Como desenhar um unicórnio](https://drawaliveapp.com/pt-pt/how-to-draw-a-unicorn/): Desenho fácil de unicórnio em 4 passos com imagens.
+- [Como desenhar um robô](https://drawaliveapp.com/pt-pt/how-to-draw-a-robot/): Desenho fácil de robô em 4 passos com imagens.
+- [Como desenhar um coelho](https://drawaliveapp.com/pt-pt/how-to-draw-a-rabbit/): Desenho fácil de coelho em 4 passos com imagens.
+- [Como desenhar um cavalo](https://drawaliveapp.com/pt-pt/how-to-draw-a-horse/): Desenho fácil de cavalo em 4 passos com imagens.
+- [Como desenhar uma girafa](https://drawaliveapp.com/pt-pt/how-to-draw-a-giraffe/): Desenho fácil de girafa em 4 passos com imagens.
+- [Como desenhar um carro](https://drawaliveapp.com/pt-pt/how-to-draw-a-car/): Desenho fácil de carro em 4 passos com imagens.
+- [Como desenhar um avião](https://drawaliveapp.com/pt-pt/how-to-draw-a-plane/): Desenho fácil de avião em 4 passos com imagens.
+- [Como desenhar uma princesa](https://drawaliveapp.com/pt-pt/how-to-draw-a-princess/): Desenho fácil de princesa em 4 passos com imagens.
+- [Como desenhar um super-herói](https://drawaliveapp.com/pt-pt/how-to-draw-a-superhero/): Desenho fácil de super-herói em 4 passos com imagens.
+- [Como desenhar um polvo](https://drawaliveapp.com/pt-pt/how-to-draw-an-octopus/): Desenho fácil de polvo em 4 passos com imagens.
+- [Como desenhar um peixe](https://drawaliveapp.com/pt-pt/how-to-draw-a-fish/): Desenho fácil de peixe em 4 passos com imagens.
+- [Como desenhar um fantasma](https://drawaliveapp.com/pt-pt/how-to-draw-a-ghost/): Desenho fácil de fantasma em 4 passos com imagens.
+- [Como desenhar uma capivara](https://drawaliveapp.com/pt-pt/how-to-draw-a-capybara/): Desenho fácil de capivara em 4 passos com imagens.
+- [Como desenhar um axolote](https://drawaliveapp.com/pt-pt/how-to-draw-an-axolotl/): Desenho fácil de axolote em 4 passos com imagens.
