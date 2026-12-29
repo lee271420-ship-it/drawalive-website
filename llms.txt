@@ -8,8 +8,8 @@
 - Styles: 3D Character, Real World, Plush Toy, Storybook, Pixel Blocks, Clay, Coloring Page, Christmas Magic
 - Output: images and 5-second videos. It does not export 3D model files and does not make physical toys
 - Free: drawing, dancing, up to 3 characters and one talking line a day
-- DrawAlive Pro: unlimited talking drawings and duets, every move and stage, unlimited characters, no watermark. US price: $39.99 a year or $14.99 a month
-- AI pictures (1 star) and AI videos (5 stars) are paid with stars, sold separately from $4.99 in the US
+- DrawAlive Pro: unlimited talking drawings and duets, every move and stage, unlimited characters, no watermark.
+- AI pictures and AI videos use stars, bought in the app
 - Requires iOS 17 or iPadOS 17 or later. There is no Android or web version
 - Not connected to Drawings Alive, or to other apps named DrawAlive (such as drawalive.app)
 
