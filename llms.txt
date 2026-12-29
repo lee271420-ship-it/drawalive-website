@@ -14,22 +14,84 @@
 - Not connected to Drawings Alive, or to other apps named DrawAlive (such as drawalive.app)
 
 ## Links
+- [Website](https://drawaliveapp.com/)
+- [App Store](https://apps.apple.com/app/id6809782208)
 
-- [Website](https://lee271420-ship-it.github.io/drawalive-website/)
-- [App Store](https://apps.apple.com/us/app/drawalive-animate-drawings/id6809782208)
+## Guides (English)
+- [Animate drawings for free](https://drawaliveapp.com/guides/animate-kids-drawings-free/): How to animate your child’s drawing for free on iPhone, iPad, in a browser or on paper, and exactly what is free in DrawAlive.
+- [Make your drawing dance](https://drawaliveapp.com/guides/make-your-drawing-dance/): Draw anyone and watch it dance. How to make your kid’s drawing dance, wave and jump, and what helps the dance look good.
+- [An animate drawing app that makes drawings move](https://drawaliveapp.com/guides/app-that-makes-drawings-move/): Looking for an app that makes drawings move? Compare on-device puppet animation and AI video, and see which fits your child.
+- [Make your drawing talk](https://drawaliveapp.com/guides/talking-drawings/): Make a drawing talk with your own voice or typed words. Funny voices, two-character duets and videos with sound, on iPhone and iPad.
+- [50 easy drawing ideas for kids](https://drawaliveapp.com/guides/drawing-ideas-for-kids/): 50 easy drawing ideas for kids: animals, monsters, people, food with legs and silly creatures, plus prompts for rainy days.
+- [A drawing app for kids, on iPad and iPhone](https://drawaliveapp.com/guides/drawing-app-for-kids/): A simple drawing app for kids on iPad and iPhone: draw with a finger, get a new idea every day and watch the drawing come alive. No ads, no account.
+- [How to digitize kids’ artwork](https://drawaliveapp.com/guides/digitize-kids-artwork/): Scan and digitize your child’s drawings with a phone: light, angle, file names, backups and what to do with the copies.
+- [How to draw an easy dinosaur](https://drawaliveapp.com/guides/how-to-draw-a-dinosaur/): An easy dinosaur drawing for kids in 4 steps, with a picture for each step. Then make your dinosaur dance.
+- [How to draw an easy cat](https://drawaliveapp.com/guides/how-to-draw-a-cat/): A cute, easy cat drawing for kids in 4 steps with pictures, then make your cat dance and talk.
+- [How to draw an easy superhero](https://drawaliveapp.com/guides/how-to-draw-a-superhero/): An easy superhero drawing for kids in 4 steps with pictures, cape included. Then watch your hero dance.
+- [How to draw an easy octopus](https://drawaliveapp.com/guides/how-to-draw-an-octopus/): A happy octopus drawing for kids in 4 steps with pictures, then watch its arms dance.
+- [How to draw an easy dog](https://drawaliveapp.com/guides/how-to-draw-a-dog/): An easy dog drawing for kids in 4 steps with a picture for each step, floppy ears and waggy tail included.
+- [How to draw an easy unicorn](https://drawaliveapp.com/guides/how-to-draw-a-unicorn/): A cute, easy unicorn drawing for kids in 4 steps with pictures: horn, rainbow mane and tail.
+- [How to draw an easy robot](https://drawaliveapp.com/guides/how-to-draw-a-robot/): An easy robot drawing for kids in 4 steps with pictures, built from squares and circles.
+- [Drawing ideas generator](https://drawaliveapp.com/guides/drawing-ideas-generator/): A free drawing ideas generator for kids. Press the button for a new prompt: a character, what it is doing and where. No sign-up, works on any device.
+- [10 drawing games for kids](https://drawaliveapp.com/guides/drawing-games-for-kids/): Ten drawing games for kids that need only paper and pencils: folding monsters, blind drawing, guess the drawing and more, for one to six players.
+- [How to draw an easy capybara](https://drawaliveapp.com/guides/how-to-draw-a-capybara/): A cute, easy capybara drawing in 4 steps with pictures, with an orange on its head.
+- [How to draw an easy axolotl](https://drawaliveapp.com/guides/how-to-draw-an-axolotl/): An easy axolotl drawing for kids in 4 steps with pictures, feathery gills included.
+- [How to draw an easy rabbit](https://drawaliveapp.com/guides/how-to-draw-a-rabbit/): An easy bunny drawing for kids in 4 steps with pictures.
+- [How to draw an easy fish](https://drawaliveapp.com/guides/how-to-draw-a-fish/): A very easy fish drawing for kids in 4 steps with pictures.
+- [How to draw a cute ghost](https://drawaliveapp.com/guides/how-to-draw-a-ghost/): A friendly, easy ghost drawing for kids in 4 steps with pictures.
+- [How to bring kids’ drawings to life](https://drawaliveapp.com/guides/bring-kids-drawings-to-life/): Five ways to bring a child’s drawing to life, from a paper flipbook to free web tools and apps, with what each one is good for.
+- [Turn a drawing into a 3D character](https://drawaliveapp.com/guides/drawing-to-3d-character/): Turn a photo of a child’s drawing into a 3D-style character on iPhone or iPad. See a real before and after, and what a 3D picture can and can’t do.
+- [Turn a drawing into a coloring page](https://drawaliveapp.com/guides/drawing-to-coloring-page/): Make a printable coloring page from your child’s own drawing. Works from a phone photo, with tips for clean lines and printing.
+- [Turn a child’s drawing into a stuffed animal](https://drawaliveapp.com/guides/drawing-to-plush/): How to go from a child’s drawing to a real plush toy: preview the design, choose between sewing and a custom maker, and what to send them.
+- [What to do with kids’ artwork](https://drawaliveapp.com/guides/what-to-do-with-kids-artwork/): A simple way to deal with the pile of kids’ artwork: what to keep, how to photograph the rest, and seven things to make from the favorites.
+- [Gifts for grandparents from kids’ drawings](https://drawaliveapp.com/guides/gifts-from-kids-drawings/): Eight gifts to make from a child’s drawing for grandparents, sorted by how much time you have, including ideas you can send the same day.
+- [Animate a paper drawing with AI](https://drawaliveapp.com/guides/animate-a-paper-drawing/): Turn a photo of a paper drawing into a short moving video on iPhone or iPad. See a red dinosaur example and tips for a clear photo.
+- [Turn a sketch into character art](https://drawaliveapp.com/guides/choose-character-art/): Turn a photo of a child’s sketch into character art and compare it with the original drawing.
 
-## Guides
+## Guides (Português)
+- [Como animar um desenho](https://drawaliveapp.com/pt/animar-desenho/): Como animar desenho infantil grátis no iPhone, no iPad, no navegador ou no papel, e o que é grátis no app DrawAlive.
+- [Faça o seu desenho dançar](https://drawaliveapp.com/pt/fazer-desenho-dancar/): Desenhe qualquer personagem e veja dançar. Dicas para o desenho que se mexe ficar divertido no iPhone e iPad.
+- [Como fazer um desenho falar](https://drawaliveapp.com/pt/fazer-desenho-falar/): Faça o desenho da criança falar com a sua voz ou com um texto. Vozes engraçadas, duetos e vídeo com som.
+- [Um jogo de desenhar para crianças](https://drawaliveapp.com/pt/app-de-desenho-infantil/): Aplicativo de desenho infantil: desenhar com o dedo, uma ideia nova por dia e o desenho ganha vida. Sem anúncios e sem cadastro.
+- [Transforme o desenho da criança em desenho para colorir](https://drawaliveapp.com/pt/desenho-para-colorir/): Como transformar o desenho colorido do seu filho em desenho para colorir e imprimir, a partir de uma foto.
+- [Como transformar um desenho em pelúcia](https://drawaliveapp.com/pt/desenho-em-pelucia/): Como transformar o desenho da criança em pelúcia: ver uma prévia, costurar ou encomendar, e o que enviar ao fabricante.
+- [Como guardar os desenhos das crianças](https://drawaliveapp.com/pt/como-guardar-desenhos/): O que fazer com os desenhos das crianças: o que guardar, como fotografar o resto e o que criar com os preferidos.
+- [Presentes com desenho de criança](https://drawaliveapp.com/pt/presente-com-desenho-de-crianca/): Ideias de presente feito com o desenho da criança para avós, inclusive para mandar no mesmo dia.
+- [50 desenhos fáceis para crianças](https://drawaliveapp.com/pt/ideias-de-desenho-para-criancas/): 50 ideias de desenhos fáceis para crianças: animais, monstros, pessoas, comidas com rosto e desafios para dias de chuva.
+- [Como desenhar um dinossauro fácil](https://drawaliveapp.com/pt/como-desenhar-um-dinossauro/): Como desenhar um dinossauro fácil em 4 passos com imagens. Depois faça o seu dinossauro dançar.
+- [Como desenhar um gato fácil](https://drawaliveapp.com/pt/como-desenhar-um-gato/): Como desenhar um gato fofo e fácil em 4 passos com imagens. Depois faça o gato dançar e falar.
+- [Como desenhar um super-herói fácil](https://drawaliveapp.com/pt/como-desenhar-um-super-heroi/): Como desenhar um super-herói fácil em 4 passos, com capa e tudo. Depois veja o herói dançar.
+- [Como desenhar um polvo fácil](https://drawaliveapp.com/pt/como-desenhar-um-polvo/): Como desenhar um polvo alegre em 4 passos com imagens e ver os tentáculos dançarem.
+- [Como desenhar um cachorro fácil](https://drawaliveapp.com/pt/como-desenhar-um-cachorro/): Desenho de cachorro fácil em 4 passos com imagens, com orelhas caídas e rabo abanando.
+- [Como desenhar um unicórnio fácil](https://drawaliveapp.com/pt/como-desenhar-um-unicornio/): Desenho de unicórnio fácil e fofo em 4 passos com imagens: chifre, crina colorida e rabo.
+- [Como desenhar um robô fácil](https://drawaliveapp.com/pt/como-desenhar-um-robo/): Desenho de robô fácil em 4 passos com imagens, feito de quadrados e círculos.
+- [Gerador de ideias de desenho](https://drawaliveapp.com/pt/gerador-de-ideias-de-desenho/): Gerador grátis de ideias para desenhar. Aperte o botão e receba um personagem, o que ele faz e onde está. Sem cadastro.
+- [10 jogos de desenho para crianças](https://drawaliveapp.com/pt/jogos-de-desenho/): Dez jogos de desenho para crianças usando só papel e lápis: monstro dobrado, desenho às cegas, adivinhe o desenho e mais.
+- [Como desenhar uma capivara fácil](https://drawaliveapp.com/pt/como-desenhar-uma-capivara/): Como desenhar uma capivara fofa e fácil em 4 passos com imagens, com laranja na cabeça.
+- [Como desenhar um axolote fácil](https://drawaliveapp.com/pt/como-desenhar-um-axolote/): Desenho de axolote fácil em 4 passos com imagens, com as brânquias.
+- [Como desenhar um coelho fácil](https://drawaliveapp.com/pt/como-desenhar-um-coelho/): Desenho de coelho fácil em 4 passos com imagens.
+- [Como desenhar um peixe fácil](https://drawaliveapp.com/pt/como-desenhar-um-peixe/): Desenho de peixe bem fácil em 4 passos com imagens.
+- [Como desenhar um fantasma fofo](https://drawaliveapp.com/pt/como-desenhar-um-fantasma/): Desenho de fantasminha fácil em 4 passos com imagens.
 
-- [How to bring kids’ drawings to life](https://lee271420-ship-it.github.io/drawalive-website/guides/bring-kids-drawings-to-life/): Five ways to bring a child’s drawing to life, from a paper flipbook to free web tools and AI apps, with what each one is good for.
-- [Turn a drawing into a 3D character](https://lee271420-ship-it.github.io/drawalive-website/guides/drawing-to-3d-character/): Turn a photo of a child’s drawing into a 3D-style character on iPhone or iPad. See a real before and after, and what a 3D picture can and can’t do.
-- [Turn a drawing into a coloring page](https://lee271420-ship-it.github.io/drawalive-website/guides/drawing-to-coloring-page/): Make a printable coloring page from your child’s own drawing. Works from a phone photo, with tips for clean lines and printing.
-- [Turn a child’s drawing into a plush toy](https://lee271420-ship-it.github.io/drawalive-website/guides/drawing-to-plush/): How to go from a child’s drawing to a real plush toy: preview the design, choose between sewing and a custom maker, and what to send them.
-- [What to do with kids’ artwork](https://lee271420-ship-it.github.io/drawalive-website/guides/what-to-do-with-kids-artwork/): A simple way to deal with the pile of kids’ artwork: what to keep, how to photograph the rest, and seven things to make from the favorites.
-- [Gifts for grandparents from kids’ drawings](https://lee271420-ship-it.github.io/drawalive-website/guides/gifts-from-kids-drawings/): Eight gifts to make from a child’s drawing for grandparents, sorted by how much time you have, including ideas you can send the same day.
-- [Make a video from a paper drawing](https://lee271420-ship-it.github.io/drawalive-website/guides/animate-a-paper-drawing/): Photograph a paper drawing, choose a motion and make a short clip on iPhone or iPad.
-- [Create character art from a sketch](https://lee271420-ship-it.github.io/drawalive-website/guides/choose-character-art/): Turn a photo of a sketch into character art and compare it with the original.
-
-## Optional
-
-- [Privacy policy](https://lee271420-ship-it.github.io/drawalive-website/privacy.html)
-- [Terms of use](https://lee271420-ship-it.github.io/drawalive-website/terms.html)
+## Guides (Español)
+- [Cómo animar dibujos](https://drawaliveapp.com/es/animar-dibujos/): Cómo animar dibujos de niños gratis en iPhone, iPad, en el navegador o en papel, y qué es gratis en DrawAlive.
+- [Haz bailar tu dibujo](https://drawaliveapp.com/es/hacer-bailar-un-dibujo/): Dibuja cualquier personaje y míralo bailar. Consejos para que el dibujo se mueva bien en iPhone y iPad.
+- [Cómo hacer hablar un dibujo](https://drawaliveapp.com/es/hacer-hablar-un-dibujo/): Haz hablar el dibujo de tu hijo con tu voz o con texto. Voces divertidas, dúos y video con sonido.
+- [Una app de dibujo para niños](https://drawaliveapp.com/es/app-de-dibujo-para-ninos/): App de dibujo para niños: dibuja con el dedo, una idea cada día y el dibujo cobra vida. Sin anuncios ni registro.
+- [Cómo convertir un dibujo en peluche](https://drawaliveapp.com/es/dibujo-a-peluche/): Cómo convertir el dibujo de un niño en peluche: vista previa, coser o encargar, y qué enviar.
+- [Cómo guardar los dibujos de los niños](https://drawaliveapp.com/es/como-guardar-dibujos-de-ninos/): Qué hacer con los dibujos de los niños: qué guardar, cómo fotografiar el resto y qué crear con los favoritos.
+- [40 dibujos fáciles para niños](https://drawaliveapp.com/es/ideas-de-dibujos-para-ninos/): 40 ideas de dibujos fáciles para niños: animales, monstruos, personas y comida con cara.
+- [Cómo dibujar un dinosaurio fácil](https://drawaliveapp.com/es/como-dibujar-un-dinosaurio/): Cómo dibujar un dinosaurio fácil en 4 pasos con imágenes. Luego hazlo bailar.
+- [Cómo dibujar un gato fácil](https://drawaliveapp.com/es/como-dibujar-un-gato/): Cómo dibujar un gato tierno y fácil en 4 pasos con imágenes.
+- [Cómo dibujar un superhéroe fácil](https://drawaliveapp.com/es/como-dibujar-un-superheroe/): Cómo dibujar un superhéroe fácil en 4 pasos, con capa.
+- [Cómo dibujar un pulpo fácil](https://drawaliveapp.com/es/como-dibujar-un-pulpo/): Cómo dibujar un pulpo alegre en 4 pasos con imágenes.
+- [Cómo dibujar un perro fácil](https://drawaliveapp.com/es/como-dibujar-un-perro/): Dibujo de perro fácil en 4 pasos con imágenes, con orejas caídas y cola.
+- [Cómo dibujar un unicornio fácil](https://drawaliveapp.com/es/como-dibujar-un-unicornio/): Dibujo de unicornio fácil y tierno en 4 pasos: cuerno, crin de colores y cola.
+- [Cómo dibujar un robot fácil](https://drawaliveapp.com/es/como-dibujar-un-robot/): Dibujo de robot fácil en 4 pasos, hecho con cuadrados y círculos.
+- [Generador de ideas para dibujar](https://drawaliveapp.com/es/generador-de-ideas-para-dibujar/): Generador gratis de ideas para dibujar. Pulsa el botón y recibe un personaje, lo que hace y dónde está. Sin registro.
+- [10 juegos de dibujar para niños](https://drawaliveapp.com/es/juegos-de-dibujar/): Diez juegos de dibujar para niños con papel y lápiz: monstruo doblado, dibujo a ciegas, adivina el dibujo y más.
+- [Cómo dibujar un capibara fácil](https://drawaliveapp.com/es/como-dibujar-un-capibara/): Dibujo de capibara fácil y tierno en 4 pasos, con una naranja en la cabeza.
+- [Cómo dibujar un ajolote fácil](https://drawaliveapp.com/es/como-dibujar-un-ajolote/): Cómo dibujar un ajolote fácil en 4 pasos con imágenes, con sus branquias.
+- [Cómo dibujar un conejo fácil](https://drawaliveapp.com/es/como-dibujar-un-conejo/): Cómo dibujar un conejo fácil en 4 pasos con imágenes.
+- [Cómo dibujar un pez fácil](https://drawaliveapp.com/es/como-dibujar-un-pez/): Dibujo de pez muy fácil en 4 pasos con imágenes.
+- [Cómo dibujar un fantasma tierno](https://drawaliveapp.com/es/como-dibujar-un-fantasma/): Dibujo de fantasma fácil para niños en 4 pasos.
