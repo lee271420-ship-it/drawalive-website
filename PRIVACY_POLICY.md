@@ -1,7 +1,7 @@
 # DrawAlive Privacy Policy
 
 **Effective date:** September 11, 2026  
-**Last updated:** December 28, 2026
+**Last updated:** December 31, 2026
 
 DrawAlive is a family-oriented creative application that helps users turn drawings and photographs into generated images and short videos. This Privacy Policy explains what information DrawAlive processes, why we process it, how long we keep it, when it is shared, and the choices and rights available to you.
 
@@ -41,6 +41,7 @@ Depending on the request and the platform, we may also process:
 
 - app version, operating-system version, device model, language, and time zone;
 - request timestamps, feature selections, job identifiers, status, latency, and error information;
+- on the DrawAlive website, anonymous visit statistics without cookies: the page viewed, language, referring website, country or region, and clicks on App Store links. To count visitors, the server derives a one-way code from the IP address and browser type that changes every day; the IP address itself is not stored;
 - pseudonymous product-interaction events, including app opens, screens visited, drawing and generation steps, subscription-page interactions, and purchase outcomes, to understand usage and improve the Service; these analytics events do not include your drawings, photos, names, email addresses, or payment-card details;
 - approximate network and security information that infrastructure providers ordinarily receive when handling a request, such as IP address and request headers; and
 - diagnostic information needed to investigate crashes, abuse, fraud, or service failures.

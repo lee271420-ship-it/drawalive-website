@@ -1,4 +1,26 @@
 (() => {
+  // 匿名访问统计：不用 Cookie，只记页面、语言、来源网站和下载按钮点击
+  if (location.hostname === "drawaliveapp.com" && !navigator.webdriver && navigator.sendBeacon) {
+    let source = new URLSearchParams(location.search).get("utm_source");
+    if (!source) {
+      try {
+        const host = new URL(document.referrer).hostname;
+        source = host === location.hostname ? "internal" : host;
+      } catch { source = "direct"; }
+    }
+    const send = (kind, place) => navigator.sendBeacon(
+      "https://drawalive-api.nutrisnap-matt2026.workers.dev/v1/web/event",
+      JSON.stringify({ kind, place, path: location.pathname, lang: document.documentElement.lang, source: source.toLowerCase() }));
+    send("view");
+    const click = (e) => {
+      const a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+      if (!a || e.button > 1) return;
+      const ct = new URL(a.href).searchParams.get("ct") || "";
+      send("click", (ct.match(/^web-[a-z]+/) || [""])[0]);
+    };
+    addEventListener("click", click, true);
+    addEventListener("auxclick", click, true);
+  }
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const seen = "IntersectionObserver" in window;
 
