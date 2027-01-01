@@ -15,8 +15,7 @@
     const click = (e) => {
       const a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
       if (!a || e.button > 1) return;
-      const ct = new URL(a.href).searchParams.get("ct") || "";
-      send("click", (ct.match(/^web-[a-z]+/) || [""])[0]);
+      send("click", a.dataset.place || "");
     };
     addEventListener("click", click, true);
     addEventListener("auxclick", click, true);
