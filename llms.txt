@@ -55,6 +55,11 @@
 - [Easy Valentine’s Day drawing for kids](https://drawaliveapp.com/guides/valentines-day-drawing/): An easy Valentine’s Day drawing for kids in 4 steps: a smiling heart with arms and legs, plus a free coloring page.
 - [Things to draw when bored](https://drawaliveapp.com/guides/things-to-draw-when-bored/): 60 easy things to draw when you are bored, sorted into quick doodles, funny characters and challenges.
 - [30 day drawing challenge for kids](https://drawaliveapp.com/guides/30-day-drawing-challenge-for-kids/): A free 30 day drawing challenge for kids with one simple prompt per day. Print the list and tick off each day.
+- [January drawing ideas: 31-day challenge 2027](https://drawaliveapp.com/guides/january-drawing-ideas/): 31 easy January drawing ideas for 2027, one prompt a day for kids: snow, animals, food and make-believe. Free to print.
+- [Easy winter drawing ideas for kids](https://drawaliveapp.com/guides/winter-drawing-ideas-for-kids/): 30 easy winter drawing ideas for kids at home or in class: snow animals, cozy things and funny scenes, with step-by-step guides.
+- [How to draw an easy snowman](https://drawaliveapp.com/guides/how-to-draw-a-snowman/): An easy snowman drawing for kids in 4 steps with pictures and a free snowman coloring page.
+- [How to draw a cute penguin](https://drawaliveapp.com/guides/how-to-draw-a-penguin/): An easy cute penguin drawing for kids in 4 steps with pictures and a free penguin coloring page.
+- [Animate a drawing with AI](https://drawaliveapp.com/guides/animate-a-drawing-with-ai/): How to animate a child’s drawing with AI on iPhone or iPad, what it changes, what it costs in DrawAlive and a free option without AI.
 - [How to bring kids’ drawings to life](https://drawaliveapp.com/guides/bring-kids-drawings-to-life/): Five ways to bring a child’s drawing to life, from a paper flipbook to free web tools and apps, with what each one is good for.
 - [Turn a drawing into a 3D character](https://drawaliveapp.com/guides/drawing-to-3d-character/): Turn a photo of a child’s drawing into a 3D-style character on iPhone or iPad. See a real before and after, and what a 3D picture can and can’t do.
 - [Turn a drawing into a coloring page](https://drawaliveapp.com/guides/drawing-to-coloring-page/): Make a printable coloring page from your child’s own drawing. Works from a phone photo, with tips for clean lines and printing.
@@ -98,6 +103,9 @@
 - [Desenho de Ano Novo 2027 fácil](https://drawaliveapp.com/pt/desenho-de-ano-novo-2027/): Ideias fáceis de desenho de Ano Novo 2027: fogos de artifício e cartão, com passo a passo e páginas para colorir grátis.
 - [Como desenhar fogos de artifício](https://drawaliveapp.com/pt/como-desenhar-fogos-de-artificio/): Desenho de fogos de artifício fácil em 4 passos, com página para colorir.
 - [Desenho de máscara de carnaval para colorir e imprimir](https://drawaliveapp.com/pt/desenho-de-mascara-de-carnaval/): Máscara de carnaval para imprimir, colorir e recortar, e como desenhar passo a passo.
+- [Desenhos de férias: 30 ideias para as crianças](https://drawaliveapp.com/pt/desenhos-de-ferias/): 30 ideias de desenho para as férias de janeiro: praia, passeios, bichos e imaginação, uma por dia.
+- [Como animar um desenho com IA](https://drawaliveapp.com/pt/animar-desenho-com-ia/): Como animar um desenho infantil com IA no iPhone ou iPad, o que muda, o que é pago no DrawAlive e uma opção grátis sem IA.
+- [Como desenhar um pinguim fofo](https://drawaliveapp.com/pt/como-desenhar-um-pinguim/): Desenho de pinguim fofo em 4 passos, com página para colorir e imprimir.
 
 ## Guides (Español)
 - [Cómo animar dibujos](https://drawaliveapp.com/es/animar-dibujos/): Cómo animar dibujos de niños gratis en iPhone, iPad, en el navegador o en papel, y qué es gratis en DrawAlive.
@@ -131,6 +139,10 @@
 - [Dibujos de Año Nuevo 2027 fáciles](https://drawaliveapp.com/es/dibujos-de-ano-nuevo-2027/): Dibujos fáciles de feliz año nuevo 2027: fuegos artificiales y tarjeta, con pasos y páginas para colorear gratis.
 - [Cómo dibujar fuegos artificiales](https://drawaliveapp.com/es/como-dibujar-fuegos-artificiales/): Dibujo de fuegos artificiales en 4 pasos, con página para colorear.
 - [Dibujos de San Valentín fáciles para niños](https://drawaliveapp.com/es/dibujos-de-san-valentin-para-ninos/): Dibujo fácil de San Valentín en 4 pasos: un corazón sonriente, con página para imprimir.
+- [Cómo animar un dibujo con IA](https://drawaliveapp.com/es/animar-dibujos-con-ia/): Cómo animar un dibujo infantil con IA en iPhone o iPad, qué cambia, qué es de pago en DrawAlive y una opción gratis sin IA.
+- [Dibujos de invierno fáciles para niños](https://drawaliveapp.com/es/dibujos-de-invierno-para-ninos/): 24 ideas fáciles de dibujos de invierno para niños, con pasos para el muñeco de nieve y el pingüino.
+- [Cómo dibujar un muñeco de nieve](https://drawaliveapp.com/es/como-dibujar-un-muneco-de-nieve/): Dibujo de muñeco de nieve en 4 pasos, con página para colorear e imprimir.
+- [Cómo dibujar un pingüino](https://drawaliveapp.com/es/como-dibujar-un-pinguino/): Dibujo de pingüino en 4 pasos, con página para colorear e imprimir.
 
 ## Guides (Deutsch)
 - [Zeichnung animieren](https://drawaliveapp.com/de/animate-kids-drawings/): Kinderzeichnungen kostenlos animieren: mit der App, im Browser oder als Daumenkino.
